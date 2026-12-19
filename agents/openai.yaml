@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿狸剧本Skill"
+  short_description: "一句想法写成分集剧本，已有剧本拆成逐镜文字表，按需导出 Excel"
+  default_prompt: "使用 $script-ali，按我的需求写分集剧本、分镜剧本，或把两份放在一起。"
